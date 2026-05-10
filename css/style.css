@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@import 'variables.css';
+@import 'atoms.css';
+@import 'molecules.css';
+@import 'organisms.css';
+
+/* Custom Specific Adjustments */
+.bali-decoration {
+  width: 100%;
+  height: auto;
+  max-width: 150px;
+  margin: var(--space-md) auto;
+  opacity: 0.8;
+}
+
+/* Form inputs styling */
+textarea.input-field {
+  resize: vertical;
+  min-height: 120px;
+}

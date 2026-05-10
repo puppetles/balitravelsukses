@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bali Travel Sukses - Immersive Bali Experience</title>
+  <meta name="description"
+    content="Explore the beauty of Bali with Bali Travel Sukses. Memorable journeys, authentic culture, and unforgettable experiences.">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="logo" style="display: flex; align-items: center; gap: 10px;">
+        <img src="images/LOGO_BTS.png" alt="BTS Logo" style="height: 40px; border-radius: 50%;">
+        <span data-i18n="title_company">Bali Travel Sukses</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero" data-i18n="nav_home">Home</a></li>
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#destinations" data-i18n="nav_destinations">Destinations</a></li>
+        <li><a href="#services" data-i18n="nav_services">Services</a></li>
+        <li><a href="#story" data-i18n="nav_story">Our Story</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+
+        <!-- Language Switcher -->
+        <li class="lang-dropdown">
+          <a href="javascript:void(0)" class="lang-dropbtn" id="current-lang-btn"><span class="flag">🇺🇸</span> EN</a>
+          <div class="lang-dropdown-content">
+            <a href="javascript:void(0)" onclick="setLanguage('en')"><span class="flag">🇺🇸</span> English</a>
+            <a href="javascript:void(0)" onclick="setLanguage('id')"><span class="flag">🇮🇩</span> Indonesia</a>
+            <a href="javascript:void(0)" onclick="setLanguage('zh-TW')"><span class="flag">🇹🇼</span> 繁體中文</a>
+            <a href="javascript:void(0)" onclick="setLanguage('zh-CN')"><span class="flag">🇨🇳</span> 简体中文</a>
+          </div>
+        </li>
+      </ul>
+      <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- Content wrapper for fade animation -->
+  <div id="content-wrapper">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <img src="images/hero_bg_1778249862595.png" alt="Bali Sunset Landscape" class="hero-bg floating-element">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="text-6xl text-gradient floating-element" style="animation-delay: 0.2s;" data-i18n="hero_title">
+          Explore the Beauty of Bali with Bali Travel Sukses</h1>
+        <p class="text-xl text-secondary" style="margin-top: 1rem; margin-bottom: 2rem;" data-i18n="hero_subtitle">
+          Memorable journeys, authentic culture, and unforgettable experiences.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary" data-i18n="btn_book">Book a Tour</a>
+          <a href="#destinations" class="btn btn-outline" data-i18n="btn_explore">Explore Destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Company Section -->
+    <section class="section-padding about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="subtitle_welcome">Welcome</span>
+          <h2 class="section-title" data-i18n="title_company">Bali Travel Sukses</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text text-secondary text-lg">
+            <p style="margin-bottom: 1rem;" data-i18n="about_p1">Welcome to your premier gateway to the Island of the
+              Gods. At Bali Travel Sukses, we specialize in curating personalized, high-end travel experiences that
+              showcase the very best of Bali.</p>
+            <p data-i18n="about_p2">With our trusted local tour services and experienced guides, you will discover the
+              hidden gems, authentic culture, and breathtaking landscapes that make Bali a world-renowned destination.
+              Whether you seek adventure, relaxation, or spiritual awakening, your journey with us will be
+              unforgettable.</p>
+          </div>
+          <div class="about-image">
+            <img src="images/welcome_picture.jpeg" alt="Balinese Culture" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scenic Experience Section -->
+    <section class="section-padding" id="destinations" style="background: rgba(255,255,255,0.02);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="subtitle_discover">Discover</span>
+          <h2 class="section-title" data-i18n="title_destinations">Breathtaking Destinations</h2>
+        </div>
+        <div class="scenery-grid">
+          <!-- Card 1 -->
+          <div class="scenic-card">
+            <img src="images/scene_beach_1778249880280.png" alt="Tropical Beach">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_beach_title">Pristine Beaches</h3>
+              <p class="text-sm" data-i18n="dest_beach_desc">Relax on white sands with crystal clear ocean waves.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="scenic-card">
+            <img src="images/scene_ricefield_1778249907939.png" alt="Rice Terraces">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_rice_title">Lush Rice Terraces</h3>
+              <p class="text-sm" data-i18n="dest_rice_desc">Wander through the peaceful, green landscapes of Tegalalang.
+              </p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="scenic-card">
+            <img src="images/scene_temple_1778249942495.png" alt="Sea Temple">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_temple_title">Ancient Temples</h3>
+              <p class="text-sm" data-i18n="dest_temple_desc">Experience the spiritual magic of Bali's coastal temples.
+              </p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="scenic-card">
+            <img src="images/scene_waterfall_1778249926134.png" alt="Hidden Waterfall">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_waterfall_title">Hidden Waterfalls</h3>
+              <p class="text-sm" data-i18n="dest_waterfall_desc">Adventure deep into the jungle to find majestic
+                waterfalls.</p>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="scenic-card">
+            <img src="images/bali_atv_1778417801531.png" alt="ATV Adventure">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_atv_title">ATV Adventure</h3>
+              <p class="text-sm" data-i18n="dest_atv_desc">Ride through muddy jungle trails and discover the wild side
+                of Bali.</p>
+            </div>
+          </div>
+          <!-- Card 6 -->
+          <div class="scenic-card">
+            <img src="images/bali_rafting_1778417819191.png" alt="White Water Rafting">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_rafting_title">White Water Rafting</h3>
+              <p class="text-sm" data-i18n="dest_rafting_desc">Experience the thrill of rafting down the Ayung River
+                canyons.</p>
+            </div>
+          </div>
+          <!-- Card 7 -->
+          <div class="scenic-card">
+            <img src="images/bali_swing_1778417836674.png" alt="Jungle Swing">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_swing_title">Jungle Swing</h3>
+              <p class="text-sm" data-i18n="dest_swing_desc">Soar high above the lush green rice terraces for
+                breathtaking views.</p>
+            </div>
+          </div>
+          <!-- Card 8 -->
+          <div class="scenic-card">
+            <img src="images/bali_paragliding_1778417854696.png" alt="Paragliding">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_para_title">Paragliding</h3>
+              <p class="text-sm" data-i18n="dest_para_desc">Fly over the magnificent coastal cliffs of Uluwatu at
+                sunset.</p>
+            </div>
+          </div>
+          <!-- Card 9 -->
+          <div class="scenic-card">
+            <img src="images/bali_watersports_1778417879013.png" alt="Tropical Watersports">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_water_title">Tropical Watersports</h3>
+              <p class="text-sm" data-i18n="dest_water_desc">Enjoy jet skiing, parasailing, and diving in crystal clear
+                waters.</p>
+            </div>
+          </div>
+          <!-- Card 10 -->
+          <div class="scenic-card">
+            <img src="images/bali_cuisine_1778417894259.png" alt="Authentic Cuisine">
+            <div class="scenic-card-content">
+              <h3 class="text-2xl font-bold" data-i18n="dest_cuisine_title">Authentic Cuisine</h3>
+              <p class="text-sm" data-i18n="dest_cuisine_desc">Taste the rich spices and flavors of traditional Balinese
+                dishes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section: Transport -->
+    <section class="section-padding" id="services" style="background: rgba(255,255,255,0.01);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="subtitle_transport">Transportation</span>
+          <h2 class="section-title" data-i18n="title_transport">Premium Rentals</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text text-secondary text-lg">
+            <p style="margin-bottom: 2rem;" data-i18n="transport_desc">Travel in comfort and style. We offer luxury car,
+              van, and bus rentals complete with professional, English-speaking local drivers to take you anywhere.</p>
+            <a href="#contact" class="btn btn-primary" data-i18n="btn_rent_vehicle">Rent a Vehicle</a>
+          </div>
+          <div class="about-image">
+            <img src="images/bali_transport_1778417909113.png" alt="Transportation Rentals" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section: Photography -->
+    <section class="section-padding about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="images/bali_photographer_1778417924509.png" alt="Professional Photography" />
+          </div>
+          <div class="about-text text-secondary">
+            <span class="section-subtitle" data-i18n="subtitle_photo">Photography</span>
+            <h2 class="section-title" data-i18n="title_photo">Capture Your Memories</h2>
+            <p class="text-lg" style="margin-bottom: 2rem;" data-i18n="photo_desc">Don't leave your vacation memories to
+              selfies. Hire our professional vacation photographers to capture stunning, high-quality photos of you and
+              your loved ones in Bali's most beautiful locations.</p>
+            <a href="#contact" class="btn btn-outline" data-i18n="btn_book_photo">Book a Photographer</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section: Wedding -->
+    <section class="section-padding" style="background: rgba(255,255,255,0.01);">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text text-secondary text-lg">
+            <span class="section-subtitle" data-i18n="subtitle_wedding">Romance</span>
+            <h2 class="section-title" data-i18n="title_wedding">Destination Weddings</h2>
+            <p style="margin-bottom: 2rem;" data-i18n="wedding_desc">Say 'I Do' in paradise. We offer full-service
+              destination wedding planning, from cliffside ceremonies overlooking the ocean to luxurious receptions in
+              private villas.</p>
+            <a href="#contact" class="btn btn-primary" data-i18n="btn_plan_wedding">Plan Your Wedding</a>
+          </div>
+          <div class="about-image">
+            <img src="images/bali_wedding_1778417946815.png" alt="Destination Wedding" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Company Story Section -->
+    <section class="section-padding about-section" id="story">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image">
+            <img src="images/company_story_1778250055796.png" alt="Balinese Hospitality">
+          </div>
+          <div class="about-text text-secondary">
+            <span class="section-subtitle" data-i18n="subtitle_story">Our Story</span>
+            <h2 class="section-title" data-i18n="title_story">The Soul of Bali</h2>
+            <p class="text-lg" style="margin-bottom: 1rem;" data-i18n="story_p1">Bali is more than just a destination;
+              it's a feeling. It's the warm smile of a local greeting you with a 'Canang Sari' offering, the scent of
+              frangipani in the air, and the soothing sounds of traditional gamelan music.</p>
+            <p class="text-lg" data-i18n="story_p2">We started Bali Travel Sukses because we wanted to share this
+              deep spiritual atmosphere and natural beauty with the world. We believe in travel that connects you to the
+              heart of the culture and leaves you emotionally inspired.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slideshow / Gallery Section -->
+    <section class="section-padding" id="gallery" style="background: rgba(255,255,255,0.02);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle" data-i18n="subtitle_gallery">Gallery</span>
+          <h2 class="section-title" data-i18n="title_gallery">Visual Journey</h2>
+        </div>
+        <div class="slideshow-container">
+          <!-- Slide 1 -->
+          <div class="slide fade">
+            <img src="images/experience_bali_paradise.jpeg" alt="Tropical Beach">
+            <div class="slide-overlay glassmorphism">
+              <h3 class="text-4xl font-bold" data-i18n="slide_1">Experience Bali Paradise</h3>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="slide fade">
+            <img src="images/discover_hidden_beaches.jpeg" alt="Hidden Waterfall">
+            <div class="slide-overlay glassmorphism">
+              <h3 class="text-4xl font-bold" data-i18n="slide_2">Discover Hidden Beaches</h3>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="slide fade">
+            <img src="images/authentic_balinese_culture.jpg" alt="Balinese Culture">
+            <div class="slide-overlay glassmorphism">
+              <h3 class="text-4xl font-bold" data-i18n="slide_3">Authentic Balinese Culture</h3>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="slide fade">
+            <img src="images/adventure_awaits_you.jpeg" alt="Rice Terraces">
+            <div class="slide-overlay glassmorphism">
+              <h3 class="text-4xl font-bold" data-i18n="slide_4">Adventure Awaits You</h3>
+            </div>
+          </div>
+          <!-- Slide 5 -->
+          <div class="slide fade">
+            <img src="images/scene_temple_1778249942495.png" alt="Ancient Temple">
+            <div class="slide-overlay glassmorphism">
+              <h3 class="text-4xl font-bold" data-i18n="slide_5">Feel the Tropical Serenity</h3>
+            </div>
+          </div>
+
+          <!-- Navigation arrows -->
+          <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+          <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+
+        <!-- Pagination dots -->
+        <div class="dots-container" style="text-align:center; margin-top:1.5rem;">
+          <span class="dot" onclick="currentSlide(1)"></span>
+          <span class="dot" onclick="currentSlide(2)"></span>
+          <span class="dot" onclick="currentSlide(3)"></span>
+          <span class="dot" onclick="currentSlide(4)"></span>
+          <span class="dot" onclick="currentSlide(5)"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Person Section -->
+    <section class="section-padding contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div>
+            <span class="section-subtitle" data-i18n="subtitle_contact">Get in Touch</span>
+            <h2 class="section-title" data-i18n="title_contact">Start Your Journey</h2>
+            <p class="text-secondary" style="margin-bottom: 2rem;" data-i18n="contact_desc">Ready to experience the
+              magic of Bali? Contact our team today and let us tailor the perfect trip for you.</p>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-user"></i></div>
+              <div>
+                <h4 class="font-bold text-sm" data-i18n="label_person">Contact Person</h4>
+                <p class="text-secondary">David Zhang</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <h4 class="font-bold text-sm" data-i18n="label_whatsapp">WhatsApp</h4>
+                <p class="text-secondary">+62 822 1888 8798</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4 class="font-bold text-sm" data-i18n="label_email">Email Address</h4>
+                <p class="text-secondary">balitravelsukses@gmail.com</p>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+              <a href="#" class="contact-icon"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="contact-icon"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="contact-icon"><svg role="img" viewBox="0 0 24 24" width="20" height="20"
+                  fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                  <title>Xiaohongshu</title>
+                  <path
+                    d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z" />
+                </svg></a>
+            </div>
+          </div>
+
+          <!-- Booking Form -->
+          <div class="contact-form">
+            <h3 class="text-2xl font-bold" style="margin-bottom: 1.5rem;" data-i18n="form_title">Book a Tour</h3>
+            <form id="booking-form">
+              <div class="form-group">
+                <input type="text" name="Name" class="input-field" placeholder="Your Name"
+                  data-i18n-placeholder="ph_name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" name="Email" class="input-field" placeholder="Email Address"
+                  data-i18n-placeholder="ph_email" required>
+              </div>
+              <div class="form-group">
+                <input type="text" name="Destination" class="input-field" placeholder="Interested Destination"
+                  data-i18n-placeholder="ph_dest" required>
+              </div>
+              <div class="form-group">
+                <textarea name="Details" class="input-field" placeholder="Additional Details (Dates, Guests, etc.)"
+                  data-i18n-placeholder="ph_details"></textarea>
+              </div>
+              <!-- FormSubmit config -->
+              <input type="hidden" name="_subject" value="New Tour Booking Request!">
+              <input type="hidden" name="_template" value="table">
+
+              <button type="submit" id="submit-btn" class="btn btn-primary" style="width: 100%;"
+                data-i18n="btn_submit">Submit
+                Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4 class="logo" style="margin-bottom: 1rem;">Bali Travel Sukses</h4>
+            <p class="text-secondary text-sm" data-i18n="footer_desc">Memorable journeys, authentic culture, and
+              unforgettable experiences in the Island of the Gods.</p>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer_links">Quick Links</h4>
+            <ul>
+              <li><a href="#hero" data-i18n="nav_home">Home</a></li>
+              <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+              <li><a href="#destinations" data-i18n="nav_destinations">Destinations</a></li>
+              <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footer_company">Company</h4>
+            <ul>
+              <li><a href="#" style="color: black;" data-i18n="link_privacy">Privacy Policy</a></li>
+              <li><a href="#" style="color: black;" data-i18n="link_terms">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2026 Bali Travel Sukses. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/translations.js"></script>
+  <script src="js/i18n.js"></script>
+
+  <!-- Simple Navbar Scroll Script -->
+  <script>
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+  <!-- Slideshow Script -->
+  <script>
+    let slideIndex = 1;
+    let slideTimer;
+
+    showSlides(slideIndex);
+
+    function startTimer() {
+      slideTimer = setInterval(() => {
+        plusSlides(1);
+      }, 5000); // 5 seconds
+    }
+
+    function resetTimer() {
+      clearInterval(slideTimer);
+      startTimer();
+    }
+
+    startTimer();
+
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+      resetTimer();
+    }
+
+    function currentSlide(n) {
+      showSlides(slideIndex = n);
+      resetTimer();
+    }
+
+    function showSlides(n) {
+      let i;
+      let slides = document.getElementsByClassName("slide");
+      let dots = document.getElementsByClassName("dot");
+      if (n > slides.length) { slideIndex = 1 }
+      if (n < 1) { slideIndex = slides.length }
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active-dot", "");
+      }
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].className += " active-dot";
+    }
+  </script>
+
+  <!-- Form Submit Script -->
+  <script>
+    document.getElementById('booking-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const submitBtn = document.getElementById('submit-btn');
+      const originalText = submitBtn.innerText;
+      submitBtn.innerText = 'Sending...';
+      submitBtn.disabled = true;
+
+      const formData = new FormData(this);
+
+      fetch("https://formsubmit.co/ajax/balitravelsukses@gmail.com", {
+        method: "POST",
+        body: formData
+      })
+        .then(response => response.json())
+        .then(data => {
+          if (data.success === 'true' || data.success === true) {
+            alert('Thank you! Your booking request has been sent successfully.');
+            this.reset();
+          } else {
+            // Usually the first time it asks for activation
+            alert('Important: We sent an activation link to balitravelsukses@gmail.com. Please check that inbox and click "Activate" so we can start receiving forms!');
+          }
+        })
+        .catch(error => {
+          alert('Error sending request. Please try again later.');
+        })
+        .finally(() => {
+          submitBtn.innerText = originalText;
+          submitBtn.disabled = false;
+        });
+    });
+  </script>
+</body>
+
+</html>
